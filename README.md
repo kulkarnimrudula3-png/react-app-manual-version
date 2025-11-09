@@ -1,2 +1,2 @@
-# react-app-manual-version
+# Manual-version
 UI of manual version
